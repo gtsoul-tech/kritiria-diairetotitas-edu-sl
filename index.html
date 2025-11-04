@@ -163,6 +163,8 @@
             background: linear-gradient(135deg, #66bb6a 0%, #43a047 100%);
             border-color: #2e7d32;
             animation: celebrate 0.6s;
+            opacity: 1 !important;
+            filter: grayscale(0%) !important;
         }
 
         @keyframes celebrate {
@@ -175,6 +177,8 @@
             background: linear-gradient(135deg, #ef5350 0%, #e53935 100%);
             border-color: #c62828;
             animation: shake 0.5s;
+            opacity: 1 !important;
+            filter: grayscale(0%) !important;
         }
 
         @keyframes shake {
@@ -185,7 +189,8 @@
 
         .option.disabled {
             pointer-events: none;
-            opacity: 0.7;
+            opacity: 0.4;
+            filter: grayscale(100%);
         }
 
         .explanation {
@@ -293,47 +298,47 @@
             {
                 question: "Ο αριθμός 468 διαιρείται ακριβώς με το 2",
                 correct: true,
-                explanation: " Μπράβο! Ένας αριθμός διαιρείται ακριβώς με το 2 όταν το τελευταίο του ψηφίο είναι 0, 2, 4, 6 ή 8. Το 468 τελειώνει σε 8, άρα διαιρείται ακριβώς με το 2!"
+                explanation: " Ένας αριθμός διαιρείται ακριβώς με το 2 όταν το τελευταίο του ψηφίο είναι 0, 2, 4, 6 ή 8. Το 468 τελειώνει σε 8, άρα διαιρείται ακριβώς με το 2!"
             },
             {
                 question: "Ο αριθμός 345 διαιρείται ακριβώς με το 3",
                 correct: true,
-                explanation: "✨ Σωστά! Για να δούμε αν ένας αριθμός διαιρείται ακριβώς με το 3, προσθέτουμε τα ψηφία του. Για το 345: 3+4+5=12, και το 12 διαιρείται ακριβώς με το 3!"
+                explanation: "✨ Για να δούμε αν ένας αριθμός διαιρείται ακριβώς με το 3, προσθέτουμε τα ψηφία του. Για το 345: 3+4+5=12, και το 12 διαιρείται ακριβώς με το 3!"
             },
             {
                 question: "Ο αριθμός 346 διαιρείται ακριβώς με το 4",
                 correct: false,
-                explanation: " Τέλεια! Κοιτάμε τα δύο τελευταία ψηφία: 46. Το 46 ΔΕΝ διαιρείται με το 4 (46÷4=11,5), άρα και ο 346 δεν διαιρείται ακριβώς με το 4!"
+                explanation: " Κοιτάμε τα δύο τελευταία ψηφία: 46. Το 46 ΔΕΝ διαιρείται με το 4 (46÷4=11,5), άρα και ο 346 δεν διαιρείται ακριβώς με το 4!"
             },
             {
                 question: "Ο αριθμός 455 διαιρείται ακριβώς με το 5",
                 correct: true,
-                explanation: " Εξαιρετικά! Ένας αριθμός διαιρείται ακριβώς με το 5 όταν τελειώνει σε 0 ή σε 5. Το 455 τελειώνει σε 5!"
+                explanation: " Ένας αριθμός διαιρείται ακριβώς με το 5 όταν τελειώνει σε 0 ή σε 5. Το 455 τελειώνει σε 5!"
             },
             {
                 question: "Ο αριθμός 729 διαιρείται ακριβώς με το 9",
                 correct: true,
-                explanation: " Φανταστικά! Προσθέτουμε τα ψηφία: 7+2+9=18, και το 18 διαιρείται ακριβώς με το 9 (18÷9=2). Άρα ο 729 διαιρείται ακριβώς με το 9!"
+                explanation: " Προσθέτουμε τα ψηφία: 7+2+9=18, και το 18 διαιρείται ακριβώς με το 9 (18÷9=2). Άρα ο 729 διαιρείται ακριβώς με το 9!"
             },
             {
                 question: "Ο αριθμός 680 διαιρείται ακριβώς με το 10",
                 correct: true,
-                explanation: " Μπράβο! Αυτό είναι εύκολο! Ένας αριθμός διαιρείται ακριβώς με το 10 όταν τελειώνει σε 0. Το 680 τελειώνει σε 0!"
+                explanation: " Ένας αριθμός διαιρείται ακριβώς με το 10 όταν τελειώνει σε 0. Το 680 τελειώνει σε 0!"
             },
             {
                 question: "Ο αριθμός 380 διαιρείται ακριβώς με το 25",
                 correct: false,
-                explanation: "✨ Υπέροχα! Κοιτάμε τα δύο τελευταία ψηφία: 80. Το 80 ΔΕΝ διαιρείται ακριβώς με το 25 (80÷25=3,2), άρα και ο 380 δεν διαιρείται ακριβώς με το 25!"
+                explanation: "✨ Κοιτάμε τα δύο τελευταία ψηφία: 80. Το 80 ΔΕΝ διαιρείται ακριβώς με το 25 (80÷25=3,2), άρα και ο 380 δεν διαιρείται ακριβώς με το 25!"
             },
             {
                 question: "Ο αριθμός 2400 διαιρείται ακριβώς με το 100",
                 correct: true,
-                explanation: " Σωστά! Ένας αριθμός διαιρείται ακριβώς με το 100 όταν τα δύο τελευταία ψηφία του είναι 00. Το 2400 τελειώνει σε 00!"
+                explanation: " Ένας αριθμός διαιρείται ακριβώς με το 100 όταν τα δύο τελευταία ψηφία του είναι 00. Το 2400 τελειώνει σε 00!"
             },
             {
                 question: "Ο αριθμός 5000 διαιρείται ακριβώς με το 1000",
                 correct: true,
-                explanation: " Τέλεια! Ένας αριθμός διαιρείται ακριβώς με το 1000 όταν τα τρία τελευταία ψηφία του είναι 000. Το 5000 τελειώνει σε 000!"
+                explanation: " Ένας αριθμός διαιρείται ακριβώς με το 1000 όταν τα τρία τελευταία ψηφία του είναι 000. Το 5000 τελειώνει σε 000!"
             }
         ];
 
@@ -382,29 +387,23 @@
             const options = document.querySelectorAll('.option');
             const correct = questions[currentQuestion].correct;
             
+            // Disable both buttons first (will grey out both)
             options.forEach((opt) => {
                 opt.classList.add('disabled');
             });
             
+            // Always highlight the correct answer in green (overrides grey)
+            if (correct) {
+                options[0].classList.add('correct'); // True is correct
+            } else {
+                options[1].classList.add('correct'); // False is correct
+            }
+            
+            // Update score if answer was correct
             if (selected === correct) {
-                // Correct answer - highlight the button clicked
-                if (selected) {
-                    options[0].classList.add('correct'); // True button
-                } else {
-                    options[1].classList.add('correct'); // False button
-                }
                 score++;
                 const percentage = Math.round((score / questions.length) * 100);
                 document.getElementById('score').textContent = percentage;
-            } else {
-                // Wrong answer
-                if (selected) {
-                    options[0].classList.add('incorrect'); // User clicked True
-                    options[1].classList.add('correct'); // False was correct
-                } else {
-                    options[1].classList.add('incorrect'); // User clicked False
-                    options[0].classList.add('correct'); // True was correct
-                }
             }
             
             const explanationBox = document.getElementById('explanationBox');
